@@ -1,8 +1,4 @@
-[**discord.ts-architecture**](../README.md) • **Docs**
-
-***
-
-[discord.ts-architecture](../README.md) / IButtonInteractionModel
+[discord.ts-architecture](../wiki/Home) / IButtonInteractionModel
 
 # Interface: IButtonInteractionModel
 
@@ -25,7 +21,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/abstractions/IButtonInteractionModel.ts#L22)
+[model/abstractions/IButtonInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/IButtonInteractionModel.ts#L22)
 
 ***
 
@@ -39,7 +35,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/abstractions/IButtonInteractionModel.ts#L29)
+[model/abstractions/IButtonInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/IButtonInteractionModel.ts#L29)
 
 ***
 
@@ -57,7 +53,7 @@ IButtonInteractionModel
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/abstractions/IButtonInteractionModel.ts#L14)
+[model/abstractions/IButtonInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/IButtonInteractionModel.ts#L14)
 
 ## Methods
 
@@ -67,7 +63,7 @@ IButtonInteractionModel
 activateDeferredReply(interaction: ButtonInteraction<CacheType>): void
 ```
 
-Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](IButtonInteractionModel.md#deferreply) timeframe
+Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Interface.IButtonInteractionModel#deferreply) timeframe
 
 #### Parameters
 
@@ -81,7 +77,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:40](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/abstractions/IButtonInteractionModel.ts#L40)
+[model/abstractions/IButtonInteractionModel.ts:40](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/IButtonInteractionModel.ts#L40)
 
 ***
 
@@ -109,4 +105,4 @@ ButtonInteraction was received
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/abstractions/IButtonInteractionModel.ts#L35)
+[model/abstractions/IButtonInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/IButtonInteractionModel.ts#L35)

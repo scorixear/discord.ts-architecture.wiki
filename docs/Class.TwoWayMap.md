@@ -1,8 +1,4 @@
-[**discord.ts-architecture**](../README.md) • **Docs**
-
-***
-
-[discord.ts-architecture](../README.md) / TwoWayMap
+[discord.ts-architecture](../wiki/Home) / TwoWayMap
 
 # Class: TwoWayMap\<K, V\>
 
@@ -22,7 +18,7 @@ to ButtonInteractionModels and SelectMenuInteractionModels.
 
 ## Implements
 
-- [`ITwoWayMap`](../interfaces/ITwoWayMap.md)\<`K`, `V`\>
+- [`ITwoWayMap`](../wiki/Interface.ITwoWayMap)\<`K`, `V`\>
 
 ## Constructors
 
@@ -42,11 +38,11 @@ The map to convert to TwoWayMap
 
 #### Returns
 
-[`TwoWayMap`](TwoWayMap.md)\<`K`, `V`\>
+[`TwoWayMap`](../wiki/Class.TwoWayMap)\<`K`, `V`\>
 
 #### Source
 
-[model/TwoWayMap.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L18)
+[model/TwoWayMap.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L18)
 
 ## Properties
 
@@ -58,7 +54,7 @@ private map: Map<K, V>;
 
 #### Source
 
-[model/TwoWayMap.ts:12](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L12)
+[model/TwoWayMap.ts:12](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L12)
 
 ***
 
@@ -70,7 +66,7 @@ private reverseMap: Map<V, K>;
 
 #### Source
 
-[model/TwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L13)
+[model/TwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L13)
 
 ## Methods
 
@@ -96,11 +92,11 @@ the value
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`find`](../interfaces/ITwoWayMap.md#find)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`find`](../wiki/Interface.ITwoWayMap#find)
 
 #### Source
 
-[model/TwoWayMap.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L76)
+[model/TwoWayMap.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L76)
 
 ***
 
@@ -126,11 +122,11 @@ the value or undefined if not found
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`findWithValue`](../interfaces/ITwoWayMap.md#findwithvalue)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`findWithValue`](../wiki/Interface.ITwoWayMap#findwithvalue)
 
 #### Source
 
-[model/TwoWayMap.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L90)
+[model/TwoWayMap.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L90)
 
 ***
 
@@ -156,11 +152,11 @@ the value
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`get`](../interfaces/ITwoWayMap.md#get)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`get`](../wiki/Interface.ITwoWayMap#get)
 
 #### Source
 
-[model/TwoWayMap.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L44)
+[model/TwoWayMap.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L44)
 
 ***
 
@@ -186,11 +182,11 @@ the key
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`revGet`](../interfaces/ITwoWayMap.md#revget)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`revGet`](../wiki/Interface.ITwoWayMap#revget)
 
 #### Source
 
-[model/TwoWayMap.ts:53](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L53)
+[model/TwoWayMap.ts:53](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L53)
 
 ***
 
@@ -218,11 +214,11 @@ Value
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`set`](../interfaces/ITwoWayMap.md#set)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`set`](../wiki/Interface.ITwoWayMap#set)
 
 #### Source
 
-[model/TwoWayMap.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L34)
+[model/TwoWayMap.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L34)
 
 ***
 
@@ -248,8 +244,8 @@ key
 
 #### Implementation of
 
-[`ITwoWayMap`](../interfaces/ITwoWayMap.md).[`typeGet`](../interfaces/ITwoWayMap.md#typeget)
+[`ITwoWayMap`](../wiki/Interface.ITwoWayMap).[`typeGet`](../wiki/Interface.ITwoWayMap#typeget)
 
 #### Source
 
-[model/TwoWayMap.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/model/TwoWayMap.ts#L62)
+[model/TwoWayMap.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/TwoWayMap.ts#L62)

@@ -1,8 +1,4 @@
-[**discord.ts-architecture**](../README.md) • **Docs**
-
-***
-
-[discord.ts-architecture](../README.md) / MessageHandler
+[discord.ts-architecture](../wiki/Home) / MessageHandler
 
 # Class: MessageHandler
 
@@ -18,7 +14,7 @@ new MessageHandler(): MessageHandler
 
 #### Returns
 
-[`MessageHandler`](MessageHandler.md)
+[`MessageHandler`](../wiki/Class.MessageHandler)
 
 ## Methods
 
@@ -72,7 +68,7 @@ the sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:174](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L174)
+[handlers/messageHandler.ts:174](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L174)
 
 ***
 
@@ -162,7 +158,7 @@ object ready to be send
 
 #### Source
 
-[handlers/messageHandler.ts:377](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L377)
+[handlers/messageHandler.ts:377](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L377)
 
 ***
 
@@ -290,7 +286,7 @@ object ready to be send
 
 #### Source
 
-[handlers/messageHandler.ts:430](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L430)
+[handlers/messageHandler.ts:430](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L430)
 
 ***
 
@@ -374,7 +370,7 @@ files: AttachmentBuilder[];
 
 #### Source
 
-[handlers/messageHandler.ts:296](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L296)
+[handlers/messageHandler.ts:296](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L296)
 
 ***
 
@@ -460,7 +456,7 @@ object from the given interaction ready to be send
 
 #### Source
 
-[handlers/messageHandler.ts:337](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L337)
+[handlers/messageHandler.ts:337](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L337)
 
 ***
 
@@ -514,7 +510,7 @@ the sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:142](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L142)
+[handlers/messageHandler.ts:142](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L142)
 
 ***
 
@@ -566,7 +562,7 @@ the sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:111](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L111)
+[handlers/messageHandler.ts:111](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L111)
 
 ***
 
@@ -622,7 +618,7 @@ The sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:69](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L69)
+[handlers/messageHandler.ts:69](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L69)
 
 ***
 
@@ -712,7 +708,7 @@ the sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:218](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L218)
+[handlers/messageHandler.ts:218](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L218)
 
 ***
 
@@ -764,7 +760,7 @@ the returned message object after sending the message
 
 #### Source
 
-[handlers/messageHandler.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L31)
+[handlers/messageHandler.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L31)
 
 ***
 
@@ -848,7 +844,7 @@ the sent message object
 
 #### Source
 
-[handlers/messageHandler.ts:531](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L531)
+[handlers/messageHandler.ts:531](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L531)
 
 ***
 
@@ -883,4 +879,4 @@ Error if one of the lines is longer than 1023 characters
 
 #### Source
 
-[handlers/messageHandler.ts:576](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/messageHandler.ts#L576)
+[handlers/messageHandler.ts:576](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/messageHandler.ts#L576)

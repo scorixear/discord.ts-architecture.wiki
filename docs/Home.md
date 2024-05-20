@@ -1,7 +1,3 @@
-**discord.ts-architecture** • **Docs**
-
-***
-
 # discord.ts-architecture
 ![GitHub License](https://img.shields.io/github/license/scorixear/discord.ts-architecture)
 ![NPM Version](https://img.shields.io/npm/v/discord.ts-architecture)
@@ -133,40 +129,40 @@ Additionally it is recommended to still catch any exception and missed rejection
 
 ### Enumerations
 
-- [WarningLevel](enumerations/WarningLevel.md)
+- [WarningLevel](../wiki/Enumeration.WarningLevel)
 
 ### Classes
 
-- [AnySelectMenuInteractionModel](classes/AnySelectMenuInteractionModel.md)
-- [AutocompleteInteractionModel](classes/AutocompleteInteractionModel.md)
-- [ButtonInteractionModel](classes/ButtonInteractionModel.md)
-- [ChannelSelectMenuInteractionModel](classes/ChannelSelectMenuInteractionModel.md)
-- [CommandInteractionModel](classes/CommandInteractionModel.md)
-- [DiscordHandler](classes/DiscordHandler.md)
-- [InteractionHandler](classes/InteractionHandler.md)
-- [Logger](classes/Logger.md)
-- [MentionableSelectMenuInteractionModel](classes/MentionableSelectMenuInteractionModel.md)
-- [MessageHandler](classes/MessageHandler.md)
-- [RoleSelectMenuInteractionModel](classes/RoleSelectMenuInteractionModel.md)
-- [StringSelectMenuInteractionModel](classes/StringSelectMenuInteractionModel.md)
-- [TwoWayMap](classes/TwoWayMap.md)
-- [UserSelectMenuInteractionModel](classes/UserSelectMenuInteractionModel.md)
+- [AnySelectMenuInteractionModel](../wiki/Class.AnySelectMenuInteractionModel)
+- [AutocompleteInteractionModel](../wiki/Class.AutocompleteInteractionModel)
+- [ButtonInteractionModel](../wiki/Class.ButtonInteractionModel)
+- [ChannelSelectMenuInteractionModel](../wiki/Class.ChannelSelectMenuInteractionModel)
+- [CommandInteractionModel](../wiki/Class.CommandInteractionModel)
+- [DiscordHandler](../wiki/Class.DiscordHandler)
+- [InteractionHandler](../wiki/Class.InteractionHandler)
+- [Logger](../wiki/Class.Logger)
+- [MentionableSelectMenuInteractionModel](../wiki/Class.MentionableSelectMenuInteractionModel)
+- [MessageHandler](../wiki/Class.MessageHandler)
+- [RoleSelectMenuInteractionModel](../wiki/Class.RoleSelectMenuInteractionModel)
+- [StringSelectMenuInteractionModel](../wiki/Class.StringSelectMenuInteractionModel)
+- [TwoWayMap](../wiki/Class.TwoWayMap)
+- [UserSelectMenuInteractionModel](../wiki/Class.UserSelectMenuInteractionModel)
 
 ### Interfaces
 
-- [IAnySelectMenuInteractionModel](interfaces/IAnySelectMenuInteractionModel.md)
-- [IAutocompleteInteractionModel](interfaces/IAutocompleteInteractionModel.md)
-- [IButtonInteractionModel](interfaces/IButtonInteractionModel.md)
-- [IChannelSelectMenuInteractionModel](interfaces/IChannelSelectMenuInteractionModel.md)
-- [ICommandInteractionModel](interfaces/ICommandInteractionModel.md)
-- [IMentionableSelectMenuInteractionModel](interfaces/IMentionableSelectMenuInteractionModel.md)
-- [IRoleSelectMenuInteractionModel](interfaces/IRoleSelectMenuInteractionModel.md)
-- [IStringSelectMenuInteractionModel](interfaces/IStringSelectMenuInteractionModel.md)
-- [ITwoWayMap](interfaces/ITwoWayMap.md)
-- [IUserSelectMenuInteractionModel](interfaces/IUserSelectMenuInteractionModel.md)
+- [IAnySelectMenuInteractionModel](../wiki/Interface.IAnySelectMenuInteractionModel)
+- [IAutocompleteInteractionModel](../wiki/Interface.IAutocompleteInteractionModel)
+- [IButtonInteractionModel](../wiki/Interface.IButtonInteractionModel)
+- [IChannelSelectMenuInteractionModel](../wiki/Interface.IChannelSelectMenuInteractionModel)
+- [ICommandInteractionModel](../wiki/Interface.ICommandInteractionModel)
+- [IMentionableSelectMenuInteractionModel](../wiki/Interface.IMentionableSelectMenuInteractionModel)
+- [IRoleSelectMenuInteractionModel](../wiki/Interface.IRoleSelectMenuInteractionModel)
+- [IStringSelectMenuInteractionModel](../wiki/Interface.IStringSelectMenuInteractionModel)
+- [ITwoWayMap](../wiki/Interface.ITwoWayMap)
+- [IUserSelectMenuInteractionModel](../wiki/Interface.IUserSelectMenuInteractionModel)
 
 ## References
 
 ### SelectMenuInteractionModel
 
-Renames and re-exports [StringSelectMenuInteractionModel](classes/StringSelectMenuInteractionModel.md)
+Renames and re-exports [StringSelectMenuInteractionModel](../wiki/Class.StringSelectMenuInteractionModel)

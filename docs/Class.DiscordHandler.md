@@ -1,8 +1,4 @@
-[**discord.ts-architecture**](../README.md) • **Docs**
-
-***
-
-[discord.ts-architecture](../README.md) / DiscordHandler
+[discord.ts-architecture](../wiki/Home) / DiscordHandler
 
 # Class: DiscordHandler
 
@@ -30,11 +26,11 @@ The intents to load
 
 #### Returns
 
-[`DiscordHandler`](DiscordHandler.md)
+[`DiscordHandler`](../wiki/Class.DiscordHandler)
 
 #### Source
 
-[handlers/discordHandler.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L28)
+[handlers/discordHandler.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L28)
 
 ## Properties
 
@@ -48,7 +44,7 @@ The client object
 
 #### Source
 
-[handlers/discordHandler.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L21)
+[handlers/discordHandler.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L21)
 
 ## Methods
 
@@ -74,7 +70,7 @@ the guild object
 
 #### Source
 
-[handlers/discordHandler.ts:57](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L57)
+[handlers/discordHandler.ts:57](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L57)
 
 ***
 
@@ -104,7 +100,7 @@ the member object
 
 #### Source
 
-[handlers/discordHandler.ts:75](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L75)
+[handlers/discordHandler.ts:75](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L75)
 
 ***
 
@@ -122,7 +118,7 @@ Returns the first guild the cient is in
 
 #### Source
 
-[handlers/discordHandler.ts:39](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L39)
+[handlers/discordHandler.ts:39](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L39)
 
 ***
 
@@ -142,7 +138,7 @@ cached guilds
 
 #### Source
 
-[handlers/discordHandler.ts:65](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L65)
+[handlers/discordHandler.ts:65](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L65)
 
 ***
 
@@ -168,7 +164,7 @@ the collection
 
 #### Source
 
-[handlers/discordHandler.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L48)
+[handlers/discordHandler.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L48)
 
 ***
 
@@ -194,7 +190,7 @@ an promise that resolves when the login is done.
 
 #### Source
 
-[handlers/discordHandler.ts:104](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L104)
+[handlers/discordHandler.ts:104](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L104)
 
 ***
 
@@ -224,7 +220,7 @@ the client this event is listening on
 
 #### Source
 
-[handlers/discordHandler.ts:85](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L85)
+[handlers/discordHandler.ts:85](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L85)
 
 ***
 
@@ -254,4 +250,4 @@ the client this event is listening on
 
 #### Source
 
-[handlers/discordHandler.ts:95](https://github.com/scorixear/discord.ts-architecture/blob/23a5e89b62121558f2e262f887835068b27155b5/src/handlers/discordHandler.ts#L95)
+[handlers/discordHandler.ts:95](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/handlers/discordHandler.ts#L95)
