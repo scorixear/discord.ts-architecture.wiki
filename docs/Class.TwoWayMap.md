@@ -42,7 +42,7 @@ The map to convert to TwoWayMap
 
 #### Source
 
-[model/TwoWayMap.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L18)
+[model/TwoWayMap.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L18)
 
 ## Properties
 
@@ -54,7 +54,7 @@ private map: Map<K, V>;
 
 #### Source
 
-[model/TwoWayMap.ts:12](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L12)
+[model/TwoWayMap.ts:12](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L12)
 
 ***
 
@@ -66,7 +66,7 @@ private reverseMap: Map<V, K>;
 
 #### Source
 
-[model/TwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L13)
+[model/TwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L13)
 
 ## Methods
 
@@ -96,7 +96,7 @@ the value
 
 #### Source
 
-[model/TwoWayMap.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L76)
+[model/TwoWayMap.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L76)
 
 ***
 
@@ -126,7 +126,7 @@ the value or undefined if not found
 
 #### Source
 
-[model/TwoWayMap.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L90)
+[model/TwoWayMap.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L90)
 
 ***
 
@@ -156,7 +156,7 @@ the value
 
 #### Source
 
-[model/TwoWayMap.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L44)
+[model/TwoWayMap.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L44)
 
 ***
 
@@ -186,7 +186,7 @@ the key
 
 #### Source
 
-[model/TwoWayMap.ts:53](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L53)
+[model/TwoWayMap.ts:53](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L53)
 
 ***
 
@@ -218,7 +218,7 @@ Value
 
 #### Source
 
-[model/TwoWayMap.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L34)
+[model/TwoWayMap.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L34)
 
 ***
 
@@ -248,4 +248,4 @@ key
 
 #### Source
 
-[model/TwoWayMap.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/TwoWayMap.ts#L62)
+[model/TwoWayMap.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/TwoWayMap.ts#L62)

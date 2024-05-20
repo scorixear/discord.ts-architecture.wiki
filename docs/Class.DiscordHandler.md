@@ -30,7 +30,7 @@ The intents to load
 
 #### Source
 
-[handlers/discordHandler.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L28)
+[handlers/discordHandler.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L28)
 
 ## Properties
 
@@ -44,7 +44,7 @@ The client object
 
 #### Source
 
-[handlers/discordHandler.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L21)
+[handlers/discordHandler.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L21)
 
 ## Methods
 
@@ -70,7 +70,7 @@ the guild object
 
 #### Source
 
-[handlers/discordHandler.ts:57](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L57)
+[handlers/discordHandler.ts:57](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L57)
 
 ***
 
@@ -100,7 +100,7 @@ the member object
 
 #### Source
 
-[handlers/discordHandler.ts:75](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L75)
+[handlers/discordHandler.ts:75](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L75)
 
 ***
 
@@ -118,7 +118,7 @@ Returns the first guild the cient is in
 
 #### Source
 
-[handlers/discordHandler.ts:39](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L39)
+[handlers/discordHandler.ts:39](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L39)
 
 ***
 
@@ -138,7 +138,7 @@ cached guilds
 
 #### Source
 
-[handlers/discordHandler.ts:65](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L65)
+[handlers/discordHandler.ts:65](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L65)
 
 ***
 
@@ -164,7 +164,7 @@ the collection
 
 #### Source
 
-[handlers/discordHandler.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L48)
+[handlers/discordHandler.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L48)
 
 ***
 
@@ -190,7 +190,7 @@ an promise that resolves when the login is done.
 
 #### Source
 
-[handlers/discordHandler.ts:104](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L104)
+[handlers/discordHandler.ts:104](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L104)
 
 ***
 
@@ -220,7 +220,7 @@ the client this event is listening on
 
 #### Source
 
-[handlers/discordHandler.ts:85](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L85)
+[handlers/discordHandler.ts:85](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L85)
 
 ***
 
@@ -250,4 +250,4 @@ the client this event is listening on
 
 #### Source
 
-[handlers/discordHandler.ts:95](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/discordHandler.ts#L95)
+[handlers/discordHandler.ts:95](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/discordHandler.ts#L95)

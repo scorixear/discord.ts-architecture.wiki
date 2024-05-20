@@ -38,7 +38,7 @@ the value
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:37](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L37)
+[model/abstractions/ITwoWayMap.ts:37](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L37)
 
 ***
 
@@ -64,7 +64,7 @@ the value or undefined if not found
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L43)
+[model/abstractions/ITwoWayMap.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L43)
 
 ***
 
@@ -90,7 +90,7 @@ the value
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:19](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L19)
+[model/abstractions/ITwoWayMap.ts:19](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L19)
 
 ***
 
@@ -116,7 +116,7 @@ the key
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L25)
+[model/abstractions/ITwoWayMap.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L25)
 
 ***
 
@@ -144,7 +144,7 @@ Value
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L13)
+[model/abstractions/ITwoWayMap.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L13)
 
 ***
 
@@ -170,4 +170,4 @@ key
 
 #### Source
 
-[model/abstractions/ITwoWayMap.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/abstractions/ITwoWayMap.ts#L31)
+[model/abstractions/ITwoWayMap.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/ITwoWayMap.ts#L31)

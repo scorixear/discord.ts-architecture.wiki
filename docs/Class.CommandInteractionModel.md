@@ -75,7 +75,7 @@ the roles that are allowed to use the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:112](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L112)
+[model/CommandInteractionModel.ts:112](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L112)
 
 ## Properties
 
@@ -97,7 +97,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L76)
+[model/CommandInteractionModel.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L76)
 
 ***
 
@@ -119,7 +119,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:69](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L69)
+[model/CommandInteractionModel.ts:69](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L69)
 
 ***
 
@@ -141,7 +141,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L55)
+[model/CommandInteractionModel.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L55)
 
 ***
 
@@ -163,7 +163,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L34)
+[model/CommandInteractionModel.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L34)
 
 ***
 
@@ -181,7 +181,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/CommandInteractionModel.ts:91](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L91)
+[model/CommandInteractionModel.ts:91](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L91)
 
 ***
 
@@ -199,7 +199,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/CommandInteractionModel.ts:98](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L98)
+[model/CommandInteractionModel.ts:98](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L98)
 
 ***
 
@@ -221,7 +221,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L41)
+[model/CommandInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L41)
 
 ***
 
@@ -243,7 +243,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L48)
+[model/CommandInteractionModel.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L48)
 
 ***
 
@@ -265,7 +265,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:83](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L83)
+[model/CommandInteractionModel.ts:83](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L83)
 
 ***
 
@@ -287,7 +287,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L62)
+[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L62)
 
 ## Methods
 
@@ -315,7 +315,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/CommandInteractionModel.ts:171](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L171)
+[model/CommandInteractionModel.ts:171](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L171)
 
 ***
 
@@ -345,7 +345,7 @@ true if the user has Permission to execute the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:190](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L190)
+[model/CommandInteractionModel.ts:190](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L190)
 
 ***
 
@@ -377,4 +377,4 @@ ChatInputCommandInteraction was received
 
 #### Source
 
-[model/CommandInteractionModel.ts:165](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/CommandInteractionModel.ts#L165)
+[model/CommandInteractionModel.ts:165](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L165)
