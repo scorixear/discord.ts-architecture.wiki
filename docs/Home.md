@@ -125,6 +125,9 @@ The inital setup for this is higher for very simple projects. I suggest creating
 This creates better readability, maintainability and also a more robust behaviour.
 Additionally it is recommended to still catch any exception and missed rejection for an application.
 
+# Wiki
+See the [Wiki](https://github.com/scorixear/discord.ts-architecture/wiki) for a detailed documentation of the library.
+
 ## API Index
 
 ### Enumerations
