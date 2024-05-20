@@ -41,7 +41,7 @@ A callback that is called after the InteractionHandler has constructed all Comma
 
 #### Source
 
-[handlers/interactionHandler.ts:64](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L64)
+[handlers/interactionHandler.ts:64](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L64)
 
 ## Properties
 
@@ -59,7 +59,7 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L43)
+[handlers/interactionHandler.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L43)
 
 ***
 
@@ -77,7 +77,7 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L55)
+[handlers/interactionHandler.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L55)
 
 ***
 
@@ -95,7 +95,7 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:49](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L49)
+[handlers/interactionHandler.ts:49](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L49)
 
 ## Methods
 
@@ -119,7 +119,7 @@ the discordHandler to activate the event for
 
 #### Source
 
-[handlers/interactionHandler.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L145)
+[handlers/interactionHandler.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L145)
 
 ***
 
@@ -147,7 +147,7 @@ the Interaction received
 
 #### Source
 
-[handlers/interactionHandler.ts:159](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L159)
+[handlers/interactionHandler.ts:159](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L159)
 
 ***
 
@@ -193,7 +193,7 @@ the guilds that are excluded from all commands [default undefined => no exclude]
 
 #### Source
 
-[handlers/interactionHandler.ts:86](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L86)
+[handlers/interactionHandler.ts:86](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L86)
 
 ***
 
@@ -217,4 +217,4 @@ private instanceOf<T>(object: any): object is T
 
 #### Source
 
-[handlers/interactionHandler.ts:241](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/handlers/interactionHandler.ts#L241)
+[handlers/interactionHandler.ts:241](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/handlers/interactionHandler.ts#L241)

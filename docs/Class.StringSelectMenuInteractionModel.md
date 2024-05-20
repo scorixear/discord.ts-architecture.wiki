@@ -53,7 +53,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L17)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L17)
 
 ## Properties
 
@@ -79,7 +79,7 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:23](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L23)
+[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:23](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L23)
 
 ***
 
@@ -105,7 +105,7 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L31)
+[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L31)
 
 ***
 
@@ -131,7 +131,7 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L15)
+[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L15)
 
 ## Methods
 
@@ -163,7 +163,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L31)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L31)
 
 ***
 
@@ -199,4 +199,4 @@ StringSelectMenuInteraction was received
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L25)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/5656ad6864964d332d389a2573386dabb16a800f/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L25)
