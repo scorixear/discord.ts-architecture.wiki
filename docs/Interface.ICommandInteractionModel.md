@@ -29,7 +29,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:56](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L56)
+[model/abstractions/ICommandInteractionModel.ts:56](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L56)
 
 ***
 
@@ -47,7 +47,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:49](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L49)
+[model/abstractions/ICommandInteractionModel.ts:49](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L49)
 
 ***
 
@@ -65,7 +65,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L35)
+[model/abstractions/ICommandInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L35)
 
 ***
 
@@ -83,7 +83,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L14)
+[model/abstractions/ICommandInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L14)
 
 ***
 
@@ -97,7 +97,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:71](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L71)
+[model/abstractions/ICommandInteractionModel.ts:71](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L71)
 
 ***
 
@@ -111,7 +111,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:78](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L78)
+[model/abstractions/ICommandInteractionModel.ts:78](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L78)
 
 ***
 
@@ -129,7 +129,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L21)
+[model/abstractions/ICommandInteractionModel.ts:21](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L21)
 
 ***
 
@@ -147,7 +147,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L28)
+[model/abstractions/ICommandInteractionModel.ts:28](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L28)
 
 ***
 
@@ -165,7 +165,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:63](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L63)
+[model/abstractions/ICommandInteractionModel.ts:63](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L63)
 
 ***
 
@@ -183,7 +183,7 @@ ICommandInteractionModel
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:42](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L42)
+[model/abstractions/ICommandInteractionModel.ts:42](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L42)
 
 ## Methods
 
@@ -207,7 +207,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L90)
+[model/abstractions/ICommandInteractionModel.ts:90](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L90)
 
 ***
 
@@ -233,7 +233,7 @@ true if the user has Permission to execute the command
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:97](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L97)
+[model/abstractions/ICommandInteractionModel.ts:97](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L97)
 
 ***
 
@@ -261,4 +261,4 @@ ChatInputCommandInteraction was received
 
 #### Source
 
-[model/abstractions/ICommandInteractionModel.ts:84](https://github.com/scorixear/discord.ts-architecture/blob/c062ea57b6828cf3da3e168047d991143f4bd97d/src/model/abstractions/ICommandInteractionModel.ts#L84)
+[model/abstractions/ICommandInteractionModel.ts:84](https://github.com/scorixear/discord.ts-architecture/blob/7ff74d7cd54fbb9e0e66afe496fa4448fa0c7e7e/src/model/abstractions/ICommandInteractionModel.ts#L84)
