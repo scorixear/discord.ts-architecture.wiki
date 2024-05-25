@@ -18,7 +18,6 @@
 - [MessageHandler](../wiki/Class.MessageHandler)
 - [RoleSelectMenuInteractionModel](../wiki/Class.RoleSelectMenuInteractionModel)
 - [StringSelectMenuInteractionModel](../wiki/Class.StringSelectMenuInteractionModel)
-- [TwoWayMap](../wiki/Class.TwoWayMap)
 - [UserSelectMenuInteractionModel](../wiki/Class.UserSelectMenuInteractionModel)
 
 ### Interfaces
@@ -31,5 +30,4 @@
 - [IMentionableSelectMenuInteractionModel](../wiki/Interface.IMentionableSelectMenuInteractionModel)
 - [IRoleSelectMenuInteractionModel](../wiki/Interface.IRoleSelectMenuInteractionModel)
 - [IStringSelectMenuInteractionModel](../wiki/Interface.IStringSelectMenuInteractionModel)
-- [ITwoWayMap](../wiki/Interface.ITwoWayMap)
 - [IUserSelectMenuInteractionModel](../wiki/Interface.IUserSelectMenuInteractionModel)

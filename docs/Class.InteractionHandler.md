@@ -12,8 +12,8 @@ and handles the 'interactionCreate' event [link to event callback needed]
 ```ts
 new InteractionHandler(
    commandInteractions: ICommandInteractionModel[], 
-   buttonInteractions: ITwoWayMap<string, IButtonInteractionModel>, 
-   selectMenuInteraction: TwoWayMap<string, IAnySelectMenuInteractionModel>, 
+   buttonInteractions: IButtonInteractionModel[], 
+   selectMenuInteraction: IAnySelectMenuInteractionModel[], 
    afterConstruct: (models: ICommandInteractionModel[]) => void): InteractionHandler
 ```
 
@@ -23,11 +23,11 @@ new InteractionHandler(
 
 The CommandInteractionModels the Interactionhandler will listen for
 
-• **buttonInteractions**: [`ITwoWayMap`](../wiki/Interface.ITwoWayMap)\<`string`, [`IButtonInteractionModel`](../wiki/Interface.IButtonInteractionModel)\>= `undefined`
+• **buttonInteractions**: [`IButtonInteractionModel`](../wiki/Interface.IButtonInteractionModel)[]= `[]`
 
 The ButtoninteractionModels the InteractionHandler will listen for [default empty]
 
-• **selectMenuInteraction**: [`TwoWayMap`](../wiki/Class.TwoWayMap)\<`string`, [`IAnySelectMenuInteractionModel`](../wiki/Interface.IAnySelectMenuInteractionModel)\>= `undefined`
+• **selectMenuInteraction**: [`IAnySelectMenuInteractionModel`](../wiki/Interface.IAnySelectMenuInteractionModel)[]= `[]`
 
 The SelectMenuInteractionModels the InteractionHandler will listen for [default empty]
 
@@ -41,14 +41,14 @@ A callback that is called after the InteractionHandler has constructed all Comma
 
 #### Source
 
-[handlers/interactionHandler.ts:64](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L64)
+[handlers/interactionHandler.ts:52](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L52)
 
 ## Properties
 
 ### buttonInteractions
 
 ```ts
-buttonInteractions: ITwoWayMap<string, IButtonInteractionModel>;
+buttonInteractions: IButtonInteractionModel[];
 ```
 
 A map of
@@ -59,7 +59,7 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L43)
+[handlers/interactionHandler.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L31)
 
 ***
 
@@ -77,14 +77,14 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L55)
+[handlers/interactionHandler.ts:43](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L43)
 
 ***
 
 ### selectMenuInteractions
 
 ```ts
-selectMenuInteractions: TwoWayMap<string, IAnySelectMenuInteractionModel>;
+selectMenuInteractions: IAnySelectMenuInteractionModel[];
 ```
 
 A map of
@@ -95,7 +95,7 @@ InteractionHandler
 
 #### Source
 
-[handlers/interactionHandler.ts:49](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L49)
+[handlers/interactionHandler.ts:37](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L37)
 
 ## Methods
 
@@ -119,7 +119,7 @@ the discordHandler to activate the event for
 
 #### Source
 
-[handlers/interactionHandler.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L145)
+[handlers/interactionHandler.ts:133](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L133)
 
 ***
 
@@ -147,7 +147,7 @@ the Interaction received
 
 #### Source
 
-[handlers/interactionHandler.ts:159](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L159)
+[handlers/interactionHandler.ts:147](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L147)
 
 ***
 
@@ -193,7 +193,7 @@ the guilds that are excluded from all commands [default undefined => no exclude]
 
 #### Source
 
-[handlers/interactionHandler.ts:86](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L86)
+[handlers/interactionHandler.ts:74](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L74)
 
 ***
 
@@ -217,4 +217,4 @@ private instanceOf<T>(object: any): object is T
 
 #### Source
 
-[handlers/interactionHandler.ts:241](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/handlers/interactionHandler.ts#L241)
+[handlers/interactionHandler.ts:185](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/handlers/interactionHandler.ts#L185)

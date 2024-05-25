@@ -20,9 +20,6 @@ Extends the CommandInteractionMOdel with an AutocompleteInteraction handler
 new AutocompleteInteractionModel(
    command: string, 
    description: string, 
-   example: string, 
-   category: string, 
-   usage: string, 
    options: any[], 
    deferReply: undefined | number, 
    deferReplyEphemeral: boolean, 
@@ -40,18 +37,6 @@ The command used in Discord
 • **description**: `string`
 
 The description of the command (not more then 120 characters)
-
-• **example**: `string`
-
-An example how to use the command
-
-• **category**: `string`
-
-The category of the command
-
-• **usage**: `string`
-
-The usage of the command
 
 • **options**: `any`[]
 
@@ -79,14 +64,14 @@ the roles that are allowed to use the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:112](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L112)
+[model/CommandInteractionModel.ts:89](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L89)
 
 ## Properties
 
 ### Ready?
 
 ```ts
-optional Ready: Promise<any>;
+optional readonly Ready: Promise<any>;
 ```
 
 A Promise that should be resolved when the command is ready to be used
@@ -105,14 +90,14 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:76](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L76)
+[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L62)
 
 ***
 
 ### allowedRoles?
 
 ```ts
-optional allowedRoles: RoleResolvable[];
+optional readonly allowedRoles: RoleResolvable[];
 ```
 
 The roles that are allowed to use the command
@@ -131,40 +116,14 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:69](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L69)
-
-***
-
-### category
-
-```ts
-category: string;
-```
-
-The category of the command
-
-#### Memberof
-
-CommandInteractionModel
-
-#### Implementation of
-
-[`IAutocompleteInteractionModel`](../wiki/Interface.IAutocompleteInteractionModel).[`category`](../wiki/Interface.IAutocompleteInteractionModel#category)
-
-#### Inherited from
-
-[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`category`](../wiki/Class.CommandInteractionModel#category)
-
-#### Source
-
-[model/CommandInteractionModel.ts:55](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L55)
+[model/CommandInteractionModel.ts:54](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L54)
 
 ***
 
 ### command
 
 ```ts
-command: string;
+readonly command: string;
 ```
 
 The command used in Discord
@@ -183,7 +142,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:34](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L34)
+[model/CommandInteractionModel.ts:38](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L38)
 
 ***
 
@@ -205,7 +164,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/CommandInteractionModel.ts:91](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L91)
+[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L22)
 
 ***
 
@@ -227,14 +186,14 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/CommandInteractionModel.ts:98](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L98)
+[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L29)
 
 ***
 
 ### description
 
 ```ts
-description: string;
+readonly description: string;
 ```
 
 The description of the command (not more then 120 characters)
@@ -253,40 +212,62 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L41)
+[model/CommandInteractionModel.ts:46](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L46)
 
 ***
 
-### example
+### id
 
 ```ts
-example: string;
+readonly id: string;
 ```
 
-An example how to use the command
+The custom-id for this interaction
+
+#### Memberof
+
+BaseInteractionModel
+
+#### Implementation of
+
+[`IAutocompleteInteractionModel`](../wiki/Interface.IAutocompleteInteractionModel).[`id`](../wiki/Interface.IAutocompleteInteractionModel#id)
+
+#### Inherited from
+
+[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`id`](../wiki/Class.CommandInteractionModel#id)
+
+#### Source
+
+[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L15)
+
+***
+
+### interactionHandler
+
+```ts
+protected interactionHandler: null | InteractionHandler = null;
+```
+
+The interaction handler that is used to handle the interaction
 
 #### Memberof
 
 CommandInteractionModel
 
-#### Implementation of
-
-[`IAutocompleteInteractionModel`](../wiki/Interface.IAutocompleteInteractionModel).[`example`](../wiki/Interface.IAutocompleteInteractionModel#example)
-
 #### Inherited from
 
-[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`example`](../wiki/Class.CommandInteractionModel#example)
+[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`interactionHandler`](../wiki/Class.CommandInteractionModel#interactionhandler)
 
 #### Source
 
-[model/CommandInteractionModel.ts:48](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L48)
+[model/CommandInteractionModel.ts:78](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L78)
 
 ***
 
 ### slashCommandBuilder
 
 ```ts
-slashCommandBuilder: SlashCommandBuilder;
+readonly slashCommandBuilder: SlashCommandBuilder;
 ```
 
 The builder used for this command
@@ -305,33 +286,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:83](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L83)
-
-***
-
-### usage
-
-```ts
-usage: string;
-```
-
-The usage of the command
-
-#### Memberof
-
-CommandInteractionModel
-
-#### Implementation of
-
-[`IAutocompleteInteractionModel`](../wiki/Interface.IAutocompleteInteractionModel).[`usage`](../wiki/Interface.IAutocompleteInteractionModel#usage)
-
-#### Inherited from
-
-[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`usage`](../wiki/Class.CommandInteractionModel#usage)
-
-#### Source
-
-[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L62)
+[model/CommandInteractionModel.ts:70](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L70)
 
 ## Methods
 
@@ -341,7 +296,7 @@ CommandInteractionModel
 activateDeferredReply(interaction: ChatInputCommandInteraction<CacheType>): void
 ```
 
-Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Class.CommandInteractionModel#deferreply) timeframe
+Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Class.AutocompleteInteractionModel#deferreply) timeframe
 
 #### Parameters
 
@@ -363,7 +318,48 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/CommandInteractionModel.ts:171](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L171)
+[model/CommandInteractionModel.ts:151](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L151)
+
+***
+
+### canHandle()
+
+```ts
+canHandle(requestedId: string, interaction: Interaction): boolean
+```
+
+Checks if the given interaction can be handled by this command
+meaning if the id is the same and the interaction is a
+
+#### Parameters
+
+• **requestedId**: `string`
+
+the id of the interaction
+
+• **interaction**: `Interaction`
+
+the interaction to check
+
+#### Returns
+
+`boolean`
+
+#### Implementation of
+
+[`IAutocompleteInteractionModel`](../wiki/Interface.IAutocompleteInteractionModel).[`canHandle`](../wiki/Interface.IAutocompleteInteractionModel#canhandle)
+
+#### Overrides
+
+[`CommandInteractionModel`](../wiki/Class.CommandInteractionModel).[`canHandle`](../wiki/Class.CommandInteractionModel#canhandle)
+
+#### See
+
+AutocompleteInteraction
+
+#### Source
+
+[model/AutocompleteInteractionModel.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/AutocompleteInteractionModel.ts#L18)
 
 ***
 
@@ -397,7 +393,7 @@ true if the user has Permission to execute the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:190](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L190)
+[model/CommandInteractionModel.ts:170](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L170)
 
 ***
 
@@ -433,7 +429,7 @@ ChatInputCommandInteraction was received
 
 #### Source
 
-[model/CommandInteractionModel.ts:165](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/CommandInteractionModel.ts#L165)
+[model/CommandInteractionModel.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L145)
 
 ***
 
@@ -461,4 +457,4 @@ the interaction received
 
 #### Source
 
-[model/AutocompleteInteractionModel.ts:16](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/AutocompleteInteractionModel.ts#L16)
+[model/AutocompleteInteractionModel.ts:26](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/AutocompleteInteractionModel.ts#L26)

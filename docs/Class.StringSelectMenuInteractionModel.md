@@ -53,7 +53,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L17)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L17)
 
 ## Properties
 
@@ -65,10 +65,6 @@ optional readonly deferReply: number;
 
 The amount of milliseconds to defer the reply if no reply was already made. If undefined, does not defer reply
 
-#### Memberof
-
-AnySelectMenuInteractionModel
-
 #### Implementation of
 
 [`IStringSelectMenuInteractionModel`](../wiki/Interface.IStringSelectMenuInteractionModel).[`deferReply`](../wiki/Interface.IStringSelectMenuInteractionModel#deferreply)
@@ -79,7 +75,7 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:23](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L23)
+[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L22)
 
 ***
 
@@ -91,10 +87,6 @@ optional readonly deferReplyEphemeral: boolean;
 
 If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
-#### Memberof
-
-AnySelectMenuInteractionModel
-
 #### Implementation of
 
 [`IStringSelectMenuInteractionModel`](../wiki/Interface.IStringSelectMenuInteractionModel).[`deferReplyEphemeral`](../wiki/Interface.IStringSelectMenuInteractionModel#deferreplyephemeral)
@@ -105,21 +97,21 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L31)
+[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L29)
 
 ***
 
 ### id
 
 ```ts
-id: string;
+readonly id: string;
 ```
 
-The custom-id for this interaction (actual custom-id can be longer, only start is checked)
+The custom-id for this interaction
 
 #### Memberof
 
-AnySelectMenuInteractionModel
+BaseInteractionModel
 
 #### Implementation of
 
@@ -131,7 +123,7 @@ AnySelectMenuInteractionModel
 
 #### Source
 
-[model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/AnySelectMenuInteractionModel.ts#L15)
+[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L15)
 
 ## Methods
 
@@ -141,7 +133,7 @@ AnySelectMenuInteractionModel
 activateDeferredReply(interaction: StringSelectMenuInteraction<CacheType>): void
 ```
 
-Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Class.AnySelectMenuInteractionModel#deferreply) timeframe
+Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Class.AutocompleteInteractionModel#deferreply) timeframe
 
 #### Parameters
 
@@ -163,7 +155,48 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:31](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L31)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L41)
+
+***
+
+### canHandle()
+
+```ts
+canHandle(requestedId: string, interaction: Interaction): boolean
+```
+
+Checks if the given interaction can be handled by this select menu model
+meaning if the id is the same and the interaction is a
+
+#### Parameters
+
+• **requestedId**: `string`
+
+the id of the interaction
+
+• **interaction**: `Interaction`
+
+the interaction to check
+
+#### Returns
+
+`boolean`
+
+#### Implementation of
+
+[`IStringSelectMenuInteractionModel`](../wiki/Interface.IStringSelectMenuInteractionModel).[`canHandle`](../wiki/Interface.IStringSelectMenuInteractionModel#canhandle)
+
+#### Overrides
+
+[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`canHandle`](../wiki/Class.AnySelectMenuInteractionModel#canhandle)
+
+#### See
+
+StringSelectMenuInteraction
+
+#### Source
+
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:27](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L27)
 
 ***
 
@@ -199,4 +232,4 @@ StringSelectMenuInteraction was received
 
 #### Source
 
-[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L25)
+[model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/StringSelectMenuInteractionModel.ts#L35)

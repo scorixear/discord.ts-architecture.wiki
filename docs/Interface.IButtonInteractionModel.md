@@ -9,6 +9,10 @@ See
 
 ButtonInteractionModel for a abstract base class
 
+## Extends
+
+- `IBaseInteractionModel`
+
 ## Properties
 
 ### deferReply?
@@ -19,9 +23,13 @@ optional readonly deferReply: number;
 
 The amount of milliseconds to defer the reply if no reply was already made. If undefined, does not defer reply
 
+#### Inherited from
+
+`IBaseInteractionModel.deferReply`
+
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/IButtonInteractionModel.ts#L22)
+[model/abstractions/IBaseInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IBaseInteractionModel.ts#L17)
 
 ***
 
@@ -33,27 +41,31 @@ optional readonly deferReplyEphemeral: boolean;
 
 If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
+#### Inherited from
+
+`IBaseInteractionModel.deferReplyEphemeral`
+
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/IButtonInteractionModel.ts#L29)
+[model/abstractions/IBaseInteractionModel.ts:24](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IBaseInteractionModel.ts#L24)
 
 ***
 
 ### id
 
 ```ts
-id: string;
+readonly id: string;
 ```
 
-The custom-id for this interaction (actual custom-id can be longer, only start is checked)
+The custom-id for this interaction
 
-#### Memberof
+#### Inherited from
 
-IButtonInteractionModel
+`IBaseInteractionModel.id`
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/IButtonInteractionModel.ts#L14)
+[model/abstractions/IBaseInteractionModel.ts:10](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IBaseInteractionModel.ts#L10)
 
 ## Methods
 
@@ -63,7 +75,7 @@ IButtonInteractionModel
 activateDeferredReply(interaction: ButtonInteraction<CacheType>): void
 ```
 
-Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Interface.IButtonInteractionModel#deferreply) timeframe
+Calls a deferred reply if the interaction was not replied to / deferred in the given [deferReply](../wiki/Interface.IAutocompleteInteractionModel#deferreply) timeframe
 
 #### Parameters
 
@@ -75,9 +87,46 @@ the interaction to activate deferred reply for
 
 `void`
 
+#### Overrides
+
+`IBaseInteractionModel.activateDeferredReply`
+
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:40](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/IButtonInteractionModel.ts#L40)
+[model/abstractions/IButtonInteractionModel.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IButtonInteractionModel.ts#L18)
+
+***
+
+### canHandle()
+
+```ts
+canHandle(requestedId: string, interaction: Interaction): boolean
+```
+
+Checks if the given interaction can be handled by this interactionModel
+meaning if the id is the same and the interaction is assigned to this interactionModel
+
+#### Parameters
+
+• **requestedId**: `string`
+
+the id of the interaction
+
+• **interaction**: `Interaction`
+
+the interaction to check
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+`IBaseInteractionModel.canHandle`
+
+#### Source
+
+[model/abstractions/IBaseInteractionModel.ts:32](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IBaseInteractionModel.ts#L32)
 
 ***
 
@@ -99,10 +148,14 @@ the interaction received
 
 `Promise`\<`void`\>
 
+#### Overrides
+
+`IBaseInteractionModel.handle`
+
 #### See
 
 ButtonInteraction was received
 
 #### Source
 
-[model/abstractions/IButtonInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/e5fbdf7238e77ce7ff52f5cb9c8070d496bca9d8/src/model/abstractions/IButtonInteractionModel.ts#L35)
+[model/abstractions/IButtonInteractionModel.ts:13](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/abstractions/IButtonInteractionModel.ts#L13)
