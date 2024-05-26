@@ -10,7 +10,7 @@ ChannelSelectMenuInteraction
 
 ## Extends
 
-- [`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel)
+- `AnySelectMenuInteractionModel`
 
 ## Implements
 
@@ -49,13 +49,31 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Overrides
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`constructor`](../wiki/Class.AnySelectMenuInteractionModel#constructors)
+`AnySelectMenuInteractionModel.constructor`
 
 #### Source
 
-[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L17)
+[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L22)
 
 ## Properties
+
+### component
+
+```ts
+readonly component: ChannelSelectMenuBuilder;
+```
+
+The component that is used to create the select menu
+
+#### Implementation of
+
+[`IChannelSelectMenuInteractionModel`](../wiki/Interface.IChannelSelectMenuInteractionModel).[`component`](../wiki/Interface.IChannelSelectMenuInteractionModel#component)
+
+#### Source
+
+[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L14)
+
+***
 
 ### deferReply?
 
@@ -71,11 +89,11 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Inherited from
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`deferReply`](../wiki/Class.AnySelectMenuInteractionModel#deferreply)
+`AnySelectMenuInteractionModel.deferReply`
 
 #### Source
 
-[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L22)
+[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L22)
 
 ***
 
@@ -93,11 +111,11 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Inherited from
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`deferReplyEphemeral`](../wiki/Class.AnySelectMenuInteractionModel#deferreplyephemeral)
+`AnySelectMenuInteractionModel.deferReplyEphemeral`
 
 #### Source
 
-[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L29)
+[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L29)
 
 ***
 
@@ -119,11 +137,11 @@ BaseInteractionModel
 
 #### Inherited from
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`id`](../wiki/Class.AnySelectMenuInteractionModel#id)
+`AnySelectMenuInteractionModel.id`
 
 #### Source
 
-[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L15)
+[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L15)
 
 ## Methods
 
@@ -151,11 +169,11 @@ the interaction to activate deferred reply for
 
 #### Overrides
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`activateDeferredReply`](../wiki/Class.AnySelectMenuInteractionModel#activatedeferredreply)
+`AnySelectMenuInteractionModel.activateDeferredReply`
 
 #### Source
 
-[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L41)
+[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:47](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L47)
 
 ***
 
@@ -188,7 +206,7 @@ the interaction to check
 
 #### Overrides
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`canHandle`](../wiki/Class.AnySelectMenuInteractionModel#canhandle)
+`AnySelectMenuInteractionModel.canHandle`
 
 #### See
 
@@ -196,7 +214,7 @@ ChannelSelectMenuInteraction
 
 #### Source
 
-[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:27](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L27)
+[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:33](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L33)
 
 ***
 
@@ -224,7 +242,7 @@ the interaction received
 
 #### Overrides
 
-[`AnySelectMenuInteractionModel`](../wiki/Class.AnySelectMenuInteractionModel).[`handle`](../wiki/Class.AnySelectMenuInteractionModel#handle)
+`AnySelectMenuInteractionModel.handle`
 
 #### See
 
@@ -232,4 +250,4 @@ ChannelSelectMenuInteraction was received
 
 #### Source
 
-[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L35)
+[model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/SelectMenuInteractionModels/ChannelSelectMenuInteractionModel.ts#L41)

@@ -64,7 +64,7 @@ the roles that are allowed to use the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:89](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L89)
+[model/CommandInteractionModel.ts:89](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L89)
 
 ## Properties
 
@@ -90,7 +90,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L62)
+[model/CommandInteractionModel.ts:62](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L62)
 
 ***
 
@@ -116,7 +116,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:54](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L54)
+[model/CommandInteractionModel.ts:54](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L54)
 
 ***
 
@@ -142,7 +142,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:38](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L38)
+[model/CommandInteractionModel.ts:38](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L38)
 
 ***
 
@@ -164,7 +164,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L22)
+[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L22)
 
 ***
 
@@ -186,7 +186,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L29)
+[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L29)
 
 ***
 
@@ -212,7 +212,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:46](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L46)
+[model/CommandInteractionModel.ts:46](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L46)
 
 ***
 
@@ -238,7 +238,7 @@ BaseInteractionModel
 
 #### Source
 
-[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L15)
+[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L15)
 
 ***
 
@@ -260,7 +260,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:78](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L78)
+[model/CommandInteractionModel.ts:78](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L78)
 
 ***
 
@@ -286,7 +286,7 @@ CommandInteractionModel
 
 #### Source
 
-[model/CommandInteractionModel.ts:70](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L70)
+[model/CommandInteractionModel.ts:70](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L70)
 
 ## Methods
 
@@ -318,7 +318,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/CommandInteractionModel.ts:151](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L151)
+[model/CommandInteractionModel.ts:151](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L151)
 
 ***
 
@@ -359,7 +359,7 @@ AutocompleteInteraction
 
 #### Source
 
-[model/AutocompleteInteractionModel.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/AutocompleteInteractionModel.ts#L18)
+[model/AutocompleteInteractionModel.ts:18](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/AutocompleteInteractionModel.ts#L18)
 
 ***
 
@@ -393,7 +393,7 @@ true if the user has Permission to execute the command
 
 #### Source
 
-[model/CommandInteractionModel.ts:170](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L170)
+[model/CommandInteractionModel.ts:170](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L170)
 
 ***
 
@@ -429,7 +429,7 @@ ChatInputCommandInteraction was received
 
 #### Source
 
-[model/CommandInteractionModel.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/CommandInteractionModel.ts#L145)
+[model/CommandInteractionModel.ts:145](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/CommandInteractionModel.ts#L145)
 
 ***
 
@@ -457,4 +457,4 @@ the interaction received
 
 #### Source
 
-[model/AutocompleteInteractionModel.ts:26](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/AutocompleteInteractionModel.ts#L26)
+[model/AutocompleteInteractionModel.ts:26](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/AutocompleteInteractionModel.ts#L26)

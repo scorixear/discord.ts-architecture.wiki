@@ -6,7 +6,6 @@
 
 ### Classes
 
-- [AnySelectMenuInteractionModel](../wiki/Class.AnySelectMenuInteractionModel)
 - [AutocompleteInteractionModel](../wiki/Class.AutocompleteInteractionModel)
 - [ButtonInteractionModel](../wiki/Class.ButtonInteractionModel)
 - [ChannelSelectMenuInteractionModel](../wiki/Class.ChannelSelectMenuInteractionModel)
@@ -22,7 +21,6 @@
 
 ### Interfaces
 
-- [IAnySelectMenuInteractionModel](../wiki/Interface.IAnySelectMenuInteractionModel)
 - [IAutocompleteInteractionModel](../wiki/Interface.IAutocompleteInteractionModel)
 - [IButtonInteractionModel](../wiki/Interface.IButtonInteractionModel)
 - [IChannelSelectMenuInteractionModel](../wiki/Interface.IChannelSelectMenuInteractionModel)

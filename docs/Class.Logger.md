@@ -43,7 +43,7 @@ the arguments to add to the logging (default console.log interpretation)
 
 #### Source
 
-[logging/logger.ts:54](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L54)
+[logging/logger.ts:54](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L54)
 
 ***
 
@@ -71,7 +71,7 @@ the arguments to add to the logging (default console.log interpretation)
 
 #### Source
 
-[logging/logger.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L44)
+[logging/logger.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L44)
 
 ***
 
@@ -117,7 +117,7 @@ WarningLevel.CRIT with error-code 1
 
 #### Source
 
-[logging/logger.ts:67](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L67)
+[logging/logger.ts:67](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L67)
 
 ***
 
@@ -145,7 +145,7 @@ the arguments to add to the logging (default console.log interpretation)
 
 #### Source
 
-[logging/logger.ts:26](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L26)
+[logging/logger.ts:26](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L26)
 
 ***
 
@@ -185,7 +185,7 @@ WarningLevel.CRIT with error-code 1
 
 #### Source
 
-[logging/logger.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L14)
+[logging/logger.ts:14](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L14)
 
 ***
 
@@ -213,4 +213,4 @@ the arguments to add to the logging (default console.log interpretation)
 
 #### Source
 
-[logging/logger.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/logger.ts#L35)
+[logging/logger.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/logger.ts#L35)

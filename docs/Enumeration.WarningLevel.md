@@ -14,7 +14,7 @@ CRIT: "CRITICAL";
 
 #### Source
 
-[logging/warninglevel.ts:8](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/warninglevel.ts#L8)
+[logging/warninglevel.ts:8](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/warninglevel.ts#L8)
 
 ***
 
@@ -26,7 +26,7 @@ ERROR: "ERROR";
 
 #### Source
 
-[logging/warninglevel.ts:7](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/warninglevel.ts#L7)
+[logging/warninglevel.ts:7](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/warninglevel.ts#L7)
 
 ***
 
@@ -38,7 +38,7 @@ INFO: "INFO";
 
 #### Source
 
-[logging/warninglevel.ts:5](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/warninglevel.ts#L5)
+[logging/warninglevel.ts:5](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/warninglevel.ts#L5)
 
 ***
 
@@ -50,4 +50,4 @@ WARN: "WARNING";
 
 #### Source
 
-[logging/warninglevel.ts:6](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/logging/warninglevel.ts#L6)
+[logging/warninglevel.ts:6](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/logging/warninglevel.ts#L6)

@@ -49,9 +49,27 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/ButtonInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/ButtonInteractionModel.ts#L17)
+[model/ButtonInteractionModel.ts:25](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/ButtonInteractionModel.ts#L25)
 
 ## Properties
+
+### component
+
+```ts
+readonly component: ButtonBuilder;
+```
+
+The button builder used to create buttons for this interaction
+
+#### Implementation of
+
+[`IButtonInteractionModel`](../wiki/Interface.IButtonInteractionModel).[`component`](../wiki/Interface.IButtonInteractionModel#component)
+
+#### Source
+
+[model/ButtonInteractionModel.ts:17](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/ButtonInteractionModel.ts#L17)
+
+***
 
 ### deferReply?
 
@@ -71,7 +89,7 @@ The amount of milliseconds to defer the reply if no reply was already made. If u
 
 #### Source
 
-[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L22)
+[model/BaseInteractionModel.ts:22](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L22)
 
 ***
 
@@ -93,7 +111,7 @@ If true, will defer reply as ephemeral, making the reply ephemeral aswell
 
 #### Source
 
-[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L29)
+[model/BaseInteractionModel.ts:29](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L29)
 
 ***
 
@@ -119,7 +137,7 @@ BaseInteractionModel
 
 #### Source
 
-[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/BaseInteractionModel.ts#L15)
+[model/BaseInteractionModel.ts:15](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/BaseInteractionModel.ts#L15)
 
 ## Methods
 
@@ -151,7 +169,7 @@ the interaction to activate deferred reply for
 
 #### Source
 
-[model/ButtonInteractionModel.ts:41](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/ButtonInteractionModel.ts#L41)
+[model/ButtonInteractionModel.ts:50](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/ButtonInteractionModel.ts#L50)
 
 ***
 
@@ -192,7 +210,7 @@ ButtonInteraction
 
 #### Source
 
-[model/ButtonInteractionModel.ts:27](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/ButtonInteractionModel.ts#L27)
+[model/ButtonInteractionModel.ts:36](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/ButtonInteractionModel.ts#L36)
 
 ***
 
@@ -228,4 +246,4 @@ ButtonInteraction was received
 
 #### Source
 
-[model/ButtonInteractionModel.ts:35](https://github.com/scorixear/discord.ts-architecture/blob/b8193d8e0edc4ee072be5b13a389553f147d2d12/src/model/ButtonInteractionModel.ts#L35)
+[model/ButtonInteractionModel.ts:44](https://github.com/scorixear/discord.ts-architecture/blob/7cd9cebe449a522cfa429f43930c16ebd22a3b41/src/model/ButtonInteractionModel.ts#L44)
